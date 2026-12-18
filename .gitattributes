@@ -1,0 +1,10 @@
+* text=auto
+
+# Binary inputs and outputs: never apply line-ending conversion.
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.lic binary
